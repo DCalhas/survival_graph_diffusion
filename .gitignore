@@ -1,0 +1,7 @@
+*.pdf
+*.svg
+__pycache__
+models/*
+.vscode
+.venv
+profiler_logs

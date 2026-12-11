@@ -1,0 +1,13 @@
+[project]
+name = "autocurve"
+dynamic = ["version"]
+description = "A set of python modules that allow automatic prediction of neurodegenerative disease symptom progession"
+readme = "README.md"
+maintainers = [
+    {name = "DCalhas", email="david.calhas@fri.uni-lj.si"},
+]
+dependencies = [
+  "torch==2.7.0",
+]
+keywords = ["machine learning", "multi modal representation"]
+requires-python = ">=3.10"
